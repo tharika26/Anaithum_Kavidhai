@@ -113,7 +113,7 @@ function App() {
         )}
         <button className="item" onClick={() => setSettings(!settings)}>Settings</button>
         <button className="item" onClick={() => setTheme(theme === "light" ? "dark" : "light")}>{theme === "light" ? "Dark" : "Light"} theme</button>
-        <div className="user"><i>T</i> கவிஞர் </div>
+        <div className="user"><i>க</i> கவிஞர் </div>
       </aside>
 
       <main>
