@@ -29,7 +29,7 @@ function App() {
   useEffect(() => save("chats", chats), [chats]);
   useEffect(() => save("english", english), [english]);
   useEffect(() => { document.documentElement.dataset.theme = theme; save("theme", theme); }, [theme]);
-  useEffect(() => end.current?.scrollIntoView({ behavior: "smooth" }), [chat?.messages, busy]);
+  useEffect(() => { end.current?.scrollIntoView({ behavior: "smooth" }); }, [chat?.messages, busy]);
   useEffect(() => { const b = box.current; b.style.height = "auto"; b.style.height = Math.min(b.scrollHeight, 160) + "px"; }, [text]);
   useEffect(() => { if (!toast) return; const t = setTimeout(() => setToast(""), 3000); return () => clearTimeout(t); }, [toast]);
 
@@ -113,7 +113,7 @@ function App() {
         )}
         <button className="item" onClick={() => setSettings(!settings)}>Settings</button>
         <button className="item" onClick={() => setTheme(theme === "light" ? "dark" : "light")}>{theme === "light" ? "Dark" : "Light"} theme</button>
-        <div className="user"><i>T</i> Tharika G</div>
+        <div className="user"><i>T</i> கவிஞர் </div>
       </aside>
 
       <main>
